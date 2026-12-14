@@ -1,0 +1,8 @@
+# Fast linking with Mold on Linux
+[target.x86_64-unknown-linux-gnu]
+rustflags = ["-C", "link-arg=-fuse-ld=mold"]
+
+# Custom aliases
+[alias]
+rr = "run --release"
+br = "build --release"
