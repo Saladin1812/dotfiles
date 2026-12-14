@@ -63,21 +63,20 @@ return {
 
   {
     "saecki/crates.nvim",
-    ft = { "toml" },
-    config = function()
-      require("crates").setup {
-        completion = {
-          cmp = {
-            enabled = true,
-          },
-        },
-      }
-      require("cmp").setup.buffer {
-        sources = { { name = "crates" } },
-      }
-    end,
+    tag = "stable",
+    event = { "BufReadPost Cargo.toml", "BufNewFile Cargo.toml" },
+    opts = {
+      completion = {
+        crates = { enabled = true },
+      },
+      lsp = {
+        enabled = true,
+        actions = true,
+        completion = true,
+        hover = true,
+      },
+    },
   },
-
   -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
