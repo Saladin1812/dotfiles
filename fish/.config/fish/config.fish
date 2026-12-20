@@ -21,4 +21,6 @@ if command -q brew
         (brew --prefix)/share/pkgconfig \
         (brew --prefix systemd)/lib/pkgconfig \
         $PKG_CONFIG_PATH
+
+    set -gx DOTNET_ROOT (brew --prefix dotnet)/libexec
 end
