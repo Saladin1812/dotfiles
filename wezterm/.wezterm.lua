@@ -27,4 +27,8 @@ config.keys = {
   },
 }
 
+config.set_environment_variables = {
+    DOTNET_ROOT = "/home/linuxbrew/.linuxbrew/opt/dotnet/libexec",
+}
+
 return config
