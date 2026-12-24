@@ -2,6 +2,7 @@ local options = {
   formatters_by_ft = {
     lua = { "stylua" },
     rust = { "rustfmt" },
+    cs = {"csharpier"},
     -- css = { "prettier" },
     -- html = { "prettier" },
   },
